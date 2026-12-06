@@ -1,4 +1,3 @@
-#10. Balancing the Train
 n=int(input())
 s=[]
 summ=0
