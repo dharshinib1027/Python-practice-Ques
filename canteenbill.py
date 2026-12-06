@@ -1,4 +1,3 @@
-#15. College Canteen Bill
 l=input().upper().split()
 code=["T","C","S","V","P"]
 items=["Tea","Coffee","Samosa","Vada","Puff"]
