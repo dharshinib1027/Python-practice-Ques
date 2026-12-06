@@ -1,4 +1,3 @@
-#8. Rising Footfall
 n=int(input())
 s=[]
 c=1
