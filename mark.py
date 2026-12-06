@@ -1,4 +1,3 @@
-#17 Result with Grace Marks
 n=int(input())
 top=""
 mt=-1
