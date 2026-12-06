@@ -1,4 +1,3 @@
-#4. Holiday Finder 2026
 s=input()
 d=int(s[:2])
 m=int(s[3:])
