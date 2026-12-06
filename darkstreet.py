@@ -1,4 +1,3 @@
-#2.Dark Street
 s=input()
 index=0
 c=0
