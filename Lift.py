@@ -1,4 +1,3 @@
-#1.The Lift Alarm
 limit=int(input())
 n=int(input())
 l=[]
