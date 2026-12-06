@@ -1,4 +1,3 @@
-#5.over by over
 l=list(input().split())
 r=0
 t=0
