@@ -1,4 +1,3 @@
-#19 – Metro Smart Card
 bal=int(input())
 trip=int(input())
 done=0
